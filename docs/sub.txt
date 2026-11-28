@@ -1,11 +1,11 @@
 #profile-title:_FRKN_Reelsprovod
 #profile-update-interval:_1
-#subscription-userinfo:_upload=438661568;_download=981737170;_total=10737418240;_expire=1795899190
-#profile-web-page-url:_https://frkn.org/subscription?id=6945ddf1-35d9-4494-8541-329547871ba4
+#subscription-userinfo:_upload=0;_download=0;_total=10737418240;_expire=1796162243
+#profile-web-page-url:_https://frkn.org/subscription?id=9c711bc2-f85e-4ff7-b355-cc072935d4f1
 #support-url:_https://t.me/frkn_support
 [Interface]
-PrivateKey_=_mWCeX7BsmYJKWqEKGYYXgj820AH9gmhc+2U759iDSR4=
-Address_=_10.77.13.67/32
+PrivateKey_=_h20QQBZr+J5uFpBtrWdTVSCAJdOGwA5j0ueHBogKD3w=
+Address_=_10.77.13.111/32
 MTU_=_1420
 DNS_=_1.1.1.1
 
@@ -32,12 +32,12 @@ Endpoint_=_109.120.178.116:443
 AllowedIPs_=_0.0.0.0/0,_::/0
 PersistentKeepalive_=_15
 
-#_France_AWG3.1__conn_id:_6f341510-b761-4f68-be76-0bbd057c1693
+#_FR_AWG_EU-04__conn_id:_c7ea016f-cf3a-4570-9031-42eb66c07e2b
 
-vless://583d0c39-7cfe-4aa1-94fd-ba7ab763f1af@bs.frkn.org:443?encryption=none&security=tls&type=xhttp&host=bs.frkn.org&path=%2Fdownloads&sni=bs.frkn.org&mode=packet-up&extra=%7B%22uplinkHTTPMethod%22%3A%22GET%22%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xPaddingHeader%22%3A%22X-Cache%22%2C%22xPaddingKey%22%3A%22_dc%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingPlacement%22%3A%22queryInHeader%22%7D#BelySlon%20%20ba7ab763f1af%20XHTTP-CDN
+vless://df5e106b-8b7f-460a-b670-486974b3df7b@bs.frkn.org:443?encryption=none&security=tls&type=xhttp&host=bs.frkn.org&path=%2Fdownloads&sni=bs.frkn.org&mode=packet-up&extra=%7B%22uplinkHTTPMethod%22%3A%22GET%22%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xPaddingHeader%22%3A%22X-Cache%22%2C%22xPaddingKey%22%3A%22_dc%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingPlacement%22%3A%22queryInHeader%22%7D#BelySlon%20%20486974b3df7b%20XHTTP-CDN
 [Interface]
-PrivateKey_=_mWCeX7BsmYJKWqEKGYYXgj820AH9gmhc+2U759iDSR4=
-Address_=_10.77.13.67/32
+PrivateKey_=_h20QQBZr+J5uFpBtrWdTVSCAJdOGwA5j0ueHBogKD3w=
+Address_=_10.77.13.111/32
 MTU_=_1420
 DNS_=_1.1.1.1
 
@@ -64,11 +64,11 @@ Endpoint_=_138.124.113.88:443
 AllowedIPs_=_0.0.0.0/0,_::/0
 PersistentKeepalive_=_15
 
-#_NL_AWG_EU-02__conn_id:_6f341510-b761-4f68-be76-0bbd057c1693
+#_NL_AWG_EU-02__conn_id:_c7ea016f-cf3a-4570-9031-42eb66c07e2b
 
 [Interface]
-PrivateKey_=_mWCeX7BsmYJKWqEKGYYXgj820AH9gmhc+2U759iDSR4=
-Address_=_10.77.13.67/32
+PrivateKey_=_h20QQBZr+J5uFpBtrWdTVSCAJdOGwA5j0ueHBogKD3w=
+Address_=_10.77.13.111/32
 MTU_=_1420
 DNS_=_1.1.1.1
 
@@ -95,11 +95,11 @@ Endpoint_=_185.156.108.232:443
 AllowedIPs_=_0.0.0.0/0,_::/0
 PersistentKeepalive_=_15
 
-#_NL_AWG_EU-01__conn_id:_6f341510-b761-4f68-be76-0bbd057c1693
+#_NL_AWG_EU-01__conn_id:_c7ea016f-cf3a-4570-9031-42eb66c07e2b
 
 [Interface]
-PrivateKey_=_mWCeX7BsmYJKWqEKGYYXgj820AH9gmhc+2U759iDSR4=
-Address_=_10.77.13.67/32
+PrivateKey_=_h20QQBZr+J5uFpBtrWdTVSCAJdOGwA5j0ueHBogKD3w=
+Address_=_10.77.13.111/32
 MTU_=_1280
 
 Jc_=_5
@@ -125,25 +125,11 @@ Endpoint_=_194.87.37.60:8443
 AllowedIPs_=_0.0.0.0/0,_::/0
 PersistentKeepalive_=_15
 
-#_RU_Рилзопровод__conn_id:_6f341510-b761-4f68-be76-0bbd057c1693
+#_RU_Рилзопровод__conn_id:_c7ea016f-cf3a-4570-9031-42eb66c07e2b
 
-
-____[Interface]
-____PrivateKey_=_fmluEitxCmO/KTdU9yolrFG6t1d+ISmipdLaZVq5OPw=
-____Address____=_10.100.19.91/32
-____DNS________=_
-
-____[Peer]
-____PublicKey___________=_bPVY+he2LwFgzRtFGHNeG68ywgMWe3/O5/zbg58leTU=
-____Endpoint____________=_194.87.37.60:51820
-____AllowedIPs__________=_0.0.0.0/0,_::/0
-____PersistentKeepalive_=_25
-
-____#_RU_Рилзопровод__conn_id:_6fbf2de0-5396-412d-ab16-251e01efbf3a
-____
 [Interface]
-PrivateKey_=_XbQnBIFumUYTXP57AbWm7f6+DAmwxTun1A1jBoM16n4=
-Address_=_100.64.12.133/32
+PrivateKey_=_xFKr+vDm1ow8rn2h9lOYkN0xnz/CkMoNGmleLX3XPmk=
+Address_=_100.64.12.172/32
 MTU_=_1420
 
 Jc_=_5
@@ -169,11 +155,11 @@ Endpoint_=_195.133.80.155:8443
 AllowedIPs_=_0.0.0.0/0,_::/0
 PersistentKeepalive_=_25
 
-#_PL1__conn_id:_333b37a8-770a-42a0-8eb0-ce935a973650
+#_PL1__conn_id:_eadc343d-5081-4452-aece-5e2d16174e62
 
 [Interface]
-PrivateKey_=_mWCeX7BsmYJKWqEKGYYXgj820AH9gmhc+2U759iDSR4=
-Address_=_10.77.13.67/32
+PrivateKey_=_h20QQBZr+J5uFpBtrWdTVSCAJdOGwA5j0ueHBogKD3w=
+Address_=_10.77.13.111/32
 MTU_=_1420
 
 Jc_=_5
@@ -199,11 +185,11 @@ Endpoint_=_195.133.80.155:8444
 AllowedIPs_=_0.0.0.0/0,_::/0
 PersistentKeepalive_=_15
 
-#_PL1__conn_id:_6f341510-b761-4f68-be76-0bbd057c1693
+#_PL1__conn_id:_c7ea016f-cf3a-4570-9031-42eb66c07e2b
 
 [Interface]
-PrivateKey_=_mWCeX7BsmYJKWqEKGYYXgj820AH9gmhc+2U759iDSR4=
-Address_=_10.77.13.67/32
+PrivateKey_=_h20QQBZr+J5uFpBtrWdTVSCAJdOGwA5j0ueHBogKD3w=
+Address_=_10.77.13.111/32
 MTU_=_1280
 
 Jc_=_5
@@ -229,25 +215,11 @@ Endpoint_=_217.149.29.118:8443
 AllowedIPs_=_0.0.0.0/0,_::/0
 PersistentKeepalive_=_15
 
-#_RU_Рилзопровод__conn_id:_6f341510-b761-4f68-be76-0bbd057c1693
+#_RU_Рилзопровод__conn_id:_c7ea016f-cf3a-4570-9031-42eb66c07e2b
 
-
-____[Interface]
-____PrivateKey_=_fmluEitxCmO/KTdU9yolrFG6t1d+ISmipdLaZVq5OPw=
-____Address____=_10.100.19.91/32
-____DNS________=_
-
-____[Peer]
-____PublicKey___________=_bPVY+he2LwFgzRtFGHNeG68ywgMWe3/O5/zbg58leTU=
-____Endpoint____________=_217.149.29.118:51820
-____AllowedIPs__________=_0.0.0.0/0,_::/0
-____PersistentKeepalive_=_25
-
-____#_RU_Рилзопровод__conn_id:_6fbf2de0-5396-412d-ab16-251e01efbf3a
-____
 [Interface]
-PrivateKey_=_mWCeX7BsmYJKWqEKGYYXgj820AH9gmhc+2U759iDSR4=
-Address_=_10.77.13.67/32
+PrivateKey_=_h20QQBZr+J5uFpBtrWdTVSCAJdOGwA5j0ueHBogKD3w=
+Address_=_10.77.13.111/32
 MTU_=_1280
 DNS_=_1.1.1.1
 
@@ -276,4 +248,4 @@ Endpoint_=_5.180.43.201:444
 AllowedIPs_=_0.0.0.0/0,_::/0
 PersistentKeepalive_=_15
 
-#_Kazakhstan__conn_id:_6f341510-b761-4f68-be76-0bbd057c1693
+#_Kazakhstan__conn_id:_c7ea016f-cf3a-4570-9031-42eb66c07e2b
