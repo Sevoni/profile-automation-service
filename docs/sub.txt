@@ -60,37 +60,6 @@ I5_=_
 
 [Peer]
 PublicKey_=_BMTx/Wg2FNs7WsIt+cnKc1XmsaDy8oACPRLVhAr13XM=
-Endpoint_=_138.124.113.88:443
-AllowedIPs_=_0.0.0.0/0,_::/0
-PersistentKeepalive_=_15
-
-#_NL_AWG_EU-02__conn_id:_c7ea016f-cf3a-4570-9031-42eb66c07e2b
-
-[Interface]
-PrivateKey_=_h20QQBZr+J5uFpBtrWdTVSCAJdOGwA5j0ueHBogKD3w=
-Address_=_10.77.13.111/32
-MTU_=_1420
-DNS_=_1.1.1.1
-
-Jc_=_5
-Jmin_=_69
-Jmax_=_136
-S1_=_48
-S2_=_47
-S3_=_22
-S4_=_11
-H1_=_100000-200000
-H2_=_300000-400000
-H3_=_500000-600000
-H4_=_700000-800000
-I1_=_r_128
-I2_=_
-I3_=_
-I4_=_
-I5_=_
-
-[Peer]
-PublicKey_=_BMTx/Wg2FNs7WsIt+cnKc1XmsaDy8oACPRLVhAr13XM=
 Endpoint_=_185.156.108.232:443
 AllowedIPs_=_0.0.0.0/0,_::/0
 PersistentKeepalive_=_15
@@ -175,6 +144,7 @@ PersistentKeepalive_=_25
 PrivateKey_=_h20QQBZr+J5uFpBtrWdTVSCAJdOGwA5j0ueHBogKD3w=
 Address_=_10.77.13.111/32
 MTU_=_1420
+DNS_=_1.1.1.1
 
 Jc_=_5
 Jmin_=_69
@@ -194,12 +164,12 @@ I4_=_
 I5_=_
 
 [Peer]
-PublicKey_=_7mCea3xvKOnT5VicYBjqkg+0VJhhvKLjwIhObUjjjlk=
-Endpoint_=_195.133.80.155:8444
+PublicKey_=_BMTx/Wg2FNs7WsIt+cnKc1XmsaDy8oACPRLVhAr13XM=
+Endpoint_=_195.133.80.155:443
 AllowedIPs_=_0.0.0.0/0,_::/0
 PersistentKeepalive_=_15
 
-#_PL1__conn_id:_c7ea016f-cf3a-4570-9031-42eb66c07e2b
+#_PL_AWG_EU-08__conn_id:_c7ea016f-cf3a-4570-9031-42eb66c07e2b
 
 [Interface]
 PrivateKey_=_h20QQBZr+J5uFpBtrWdTVSCAJdOGwA5j0ueHBogKD3w=
