@@ -98,36 +98,6 @@ PersistentKeepalive_=_15
 #_NL_AWG_EU-01__conn_id:_705d3a29-f2f1-4b87-87f8-f3586125c2d1
 
 [Interface]
-PrivateKey_=_L00jXlTLf3g5iu0uMB9eMTB2nDNvKAVeO3fSNj+H0XY=
-Address_=_10.77.13.125/32
-MTU_=_1280
-
-Jc_=_5
-Jmin_=_69
-Jmax_=_136
-S1_=_48
-S2_=_47
-S3_=_22
-S4_=_11
-H1_=_1000000
-H2_=_2000000
-H3_=_3000000
-H4_=_4000000
-I1_=_
-I2_=_
-I3_=_
-I4_=_
-I5_=_
-
-[Peer]
-PublicKey_=_ugdosN1Smqf5WwYNpSQ4zK2QLbX687f9+Qm7zCnPOm8=
-Endpoint_=_194.87.37.60:8443
-AllowedIPs_=_0.0.0.0/0,_::/0
-PersistentKeepalive_=_15
-
-#_RU_Рилзопровод__conn_id:_705d3a29-f2f1-4b87-87f8-f3586125c2d1
-
-[Interface]
 PrivateKey_=_EohzCqdFyR+zWYOHoWxQTONQOcKqDqV/K/ok6Z1BCp8=
 Address_=_100.64.12.186/32
 MTU_=_1420
@@ -161,7 +131,6 @@ PersistentKeepalive_=_25
 PrivateKey_=_L00jXlTLf3g5iu0uMB9eMTB2nDNvKAVeO3fSNj+H0XY=
 Address_=_10.77.13.125/32
 MTU_=_1420
-DNS_=_1.1.1.1
 
 Jc_=_5
 Jmin_=_69
@@ -181,12 +150,12 @@ I4_=_
 I5_=_
 
 [Peer]
-PublicKey_=_BMTx/Wg2FNs7WsIt+cnKc1XmsaDy8oACPRLVhAr13XM=
-Endpoint_=_195.133.80.155:443
+PublicKey_=_7mCea3xvKOnT5VicYBjqkg+0VJhhvKLjwIhObUjjjlk=
+Endpoint_=_195.133.80.155:8444
 AllowedIPs_=_0.0.0.0/0,_::/0
 PersistentKeepalive_=_15
 
-#_PL_AWG_EU-08__conn_id:_705d3a29-f2f1-4b87-87f8-f3586125c2d1
+#_PL1__conn_id:_705d3a29-f2f1-4b87-87f8-f3586125c2d1
 
 [Interface]
 PrivateKey_=_L00jXlTLf3g5iu0uMB9eMTB2nDNvKAVeO3fSNj+H0XY=
@@ -218,6 +187,20 @@ PersistentKeepalive_=_15
 
 #_RU_Рилзопровод__conn_id:_705d3a29-f2f1-4b87-87f8-f3586125c2d1
 
+
+____[Interface]
+____PrivateKey_=_ZCgb2rEXkhFYJIUU25NtwQRylMKsfAAteJ82jaC9xzo=
+____Address____=_10.100.19.142/32
+____DNS________=_
+
+____[Peer]
+____PublicKey___________=_bPVY+he2LwFgzRtFGHNeG68ywgMWe3/O5/zbg58leTU=
+____Endpoint____________=_217.149.29.118:51820
+____AllowedIPs__________=_0.0.0.0/0,_::/0
+____PersistentKeepalive_=_25
+
+____#_RU_Рилзопровод__conn_id:_0ed08f34-d748-4489-8dcf-6ca17c8f2542
+____
 [Interface]
 PrivateKey_=_L00jXlTLf3g5iu0uMB9eMTB2nDNvKAVeO3fSNj+H0XY=
 Address_=_10.77.13.125/32
