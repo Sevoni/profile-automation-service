@@ -32,7 +32,7 @@ Endpoint_=_109.120.178.116:443
 AllowedIPs_=_0.0.0.0/0,_::/0
 PersistentKeepalive_=_15
 
-#_Please_update_app__conn_id:_9b8171c4-e57d-44dd-bd2f-cdf7ba453130
+#_FR_AWG_EU-04__conn_id:_9b8171c4-e57d-44dd-bd2f-cdf7ba453130
 
 vless://bee8e31d-0035-4bd2-96af-4c04f6a84fbc@repo2.frkn.org:443?encryption=none&security=tls&type=xhttp&host=repo2.frkn.org&path=%2Fdownloads&sni=repo2.frkn.org&mode=packet-up&extra=%7B%22uplinkHTTPMethod%22%3A%22GET%22%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xPaddingHeader%22%3A%22X-Cache%22%2C%22xPaddingKey%22%3A%22_dc%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingPlacement%22%3A%22queryInHeader%22%7D#BelySlon%20%204c04f6a84fbc%20XHTTP-CDN
 [Interface]
@@ -97,51 +97,6 @@ PersistentKeepalive_=_15
 
 #_PL1__conn_id:_9b8171c4-e57d-44dd-bd2f-cdf7ba453130
 
-[Interface]
-PrivateKey_=_E/6BiI3jQM3umI2cCFZA16Tk+/T/XQB9AK6ipw7/kRU=
-Address_=_10.77.13.136/32
-MTU_=_1280
-DNS_=_1.1.1.1,1.0.0.1
-
-Jc_=_5
-Jmin_=_69
-Jmax_=_136
-S1_=_48
-S2_=_47
-S3_=_22
-S4_=_11
-H1_=_1000000
-H2_=_2000000
-H3_=_3000000
-H4_=_4000000
-I1_=_
-I2_=_
-I3_=_
-I4_=_
-I5_=_
-
-[Peer]
-PublicKey_=_ugdosN1Smqf5WwYNpSQ4zK2QLbX687f9+Qm7zCnPOm8=
-Endpoint_=_217.149.29.118:8443
-AllowedIPs_=_0.0.0.0/0,_::/0
-PersistentKeepalive_=_15
-
-#_RU_Рилзопровод__conn_id:_9b8171c4-e57d-44dd-bd2f-cdf7ba453130
-
-
-____[Interface]
-____PrivateKey_=_tqE+7odeZLYK7noqQxvm9I/wpiUD5soDiCfHpSQs/I4=
-____Address____=_10.100.19.155/32
-____DNS________=_1.1.1.1,1.0.0.1
-
-____[Peer]
-____PublicKey___________=_bPVY+he2LwFgzRtFGHNeG68ywgMWe3/O5/zbg58leTU=
-____Endpoint____________=_217.149.29.118:51820
-____AllowedIPs__________=_0.0.0.0/0,_::/0
-____PersistentKeepalive_=_25
-
-____#_RU_Рилзопровод__conn_id:_a2db16ae-2b98-4193-9020-53d862ed3297
-____
 [Interface]
 PrivateKey_=_E/6BiI3jQM3umI2cCFZA16Tk+/T/XQB9AK6ipw7/kRU=
 Address_=_10.77.13.136/32
