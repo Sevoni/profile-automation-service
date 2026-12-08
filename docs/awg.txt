@@ -35,16 +35,16 @@ PersistentKeepalive = 25
 [Interface]
 PrivateKey = E/6BiI3jQM3umI2cCFZA16Tk+/T/XQB9AK6ipw7/kRU=
 Address = 10.77.13.136/32
-MTU = 1280
+MTU = 1420
 DNS = 1.1.1.1
 
-Jc = 6
-Jmin = 57
-Jmax = 141
-S1 = 41
-S2 = 54
-S3 = 14
-S4 = 9
+Jc = 5
+Jmin = 69
+Jmax = 136
+S1 = 48
+S2 = 47
+S3 = 22
+S4 = 11
 H1 = 100000-200000
 H2 = 300000-400000
 H3 = 500000-600000
@@ -54,16 +54,14 @@ I2 = 0
 I3 = 0
 I4 = 0
 I5 = 0
-RandomTrailers = on
-DisableCookies = on
 
 [Peer]
-PublicKey = cJRxoCK7cjucOBJqBlZJX9IkiweJ4fyqR9plBYWhwFw=
-Endpoint = 5.180.43.201:444
+PublicKey = BMTx/Wg2FNs7WsIt+cnKc1XmsaDy8oACPRLVhAr13XM=
+Endpoint = 195.133.80.155:443
 AllowedIPs = 0.0.0.0/0, ::/0
 PersistentKeepalive = 15
 
-# Kazakhstan — conn_id: 9b8171c4-e57d-44dd-bd2f-cdf7ba453130
+# PL AWG EU-08 — conn_id: 9b8171c4-e57d-44dd-bd2f-cdf7ba453130
 
 [Interface]
 PrivateKey = E/6BiI3jQM3umI2cCFZA16Tk+/T/XQB9AK6ipw7/kRU=
@@ -121,25 +119,25 @@ I5 = 0
 
 [Peer]
 PublicKey = BMTx/Wg2FNs7WsIt+cnKc1XmsaDy8oACPRLVhAr13XM=
-Endpoint = 195.133.80.155:443
+Endpoint = 109.120.178.116:443
 AllowedIPs = 0.0.0.0/0, ::/0
 PersistentKeepalive = 15
 
-# PL AWG EU-08 — conn_id: 9b8171c4-e57d-44dd-bd2f-cdf7ba453130
+# FR AWG EU-04 — conn_id: 9b8171c4-e57d-44dd-bd2f-cdf7ba453130
 
 [Interface]
 PrivateKey = E/6BiI3jQM3umI2cCFZA16Tk+/T/XQB9AK6ipw7/kRU=
 Address = 10.77.13.136/32
-MTU = 1420
+MTU = 1280
 DNS = 1.1.1.1
 
-Jc = 5
-Jmin = 69
-Jmax = 136
-S1 = 48
-S2 = 47
-S3 = 22
-S4 = 11
+Jc = 6
+Jmin = 57
+Jmax = 141
+S1 = 41
+S2 = 54
+S3 = 14
+S4 = 9
 H1 = 100000-200000
 H2 = 300000-400000
 H3 = 500000-600000
@@ -149,14 +147,16 @@ I2 = 0
 I3 = 0
 I4 = 0
 I5 = 0
+RandomTrailers = on
+DisableCookies = on
 
 [Peer]
-PublicKey = BMTx/Wg2FNs7WsIt+cnKc1XmsaDy8oACPRLVhAr13XM=
-Endpoint = 109.120.178.116:443
+PublicKey = cJRxoCK7cjucOBJqBlZJX9IkiweJ4fyqR9plBYWhwFw=
+Endpoint = 5.180.43.201:444
 AllowedIPs = 0.0.0.0/0, ::/0
 PersistentKeepalive = 15
 
-# FR AWG EU-04 — conn_id: 9b8171c4-e57d-44dd-bd2f-cdf7ba453130
+# Kazakhstan — conn_id: 9b8171c4-e57d-44dd-bd2f-cdf7ba453130
 
 [Interface]
 PrivateKey = E/6BiI3jQM3umI2cCFZA16Tk+/T/XQB9AK6ipw7/kRU=
