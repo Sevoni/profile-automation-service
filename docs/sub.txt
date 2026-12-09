@@ -34,6 +34,7 @@ PersistentKeepalive_=_15
 
 #_Please_update_app__conn_id:_28a24bad-5dfa-4d34-a0b9-46d360687a27
 
+vless://5d79ea11-9fc9-4c51-956f-2dec8f078b0c@repo2.frkn.org:443?encryption=none&security=tls&type=xhttp&host=repo2.frkn.org&path=%2Fdownloads&sni=repo2.frkn.org&mode=packet-up&extra=%7B%22uplinkHTTPMethod%22%3A%22GET%22%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xPaddingHeader%22%3A%22X-Cache%22%2C%22xPaddingKey%22%3A%22_dc%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingPlacement%22%3A%22queryInHeader%22%7D#BelySlon%20%202dec8f078b0c%20XHTTP-CDN
 [Interface]
 PrivateKey_=_KESIqxPSjBBwz5IDHJ3WqlzXFMk29SlEbmup8y8xv20=
 Address_=_100.64.12.205/32
