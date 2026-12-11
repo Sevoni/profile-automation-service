@@ -70,7 +70,7 @@ PersistentKeepalive_=_25
 PrivateKey_=_FjK61xkHkinJhNNNdHP540DJBKeplV7S8UUAP9L4MOM=
 Address_=_10.77.13.146/32
 MTU_=_1420
-DNS_=_1.1.1.1
+DNS_=_1.1.1.1,1.0.0.1
 
 Jc_=_5
 Jmin_=_69
@@ -90,9 +90,42 @@ I4_=_
 I5_=_
 
 [Peer]
-PublicKey_=_BMTx/Wg2FNs7WsIt+cnKc1XmsaDy8oACPRLVhAr13XM=
-Endpoint_=_195.133.80.155:443
+PublicKey_=_7mCea3xvKOnT5VicYBjqkg+0VJhhvKLjwIhObUjjjlk=
+Endpoint_=_195.133.80.155:8444
 AllowedIPs_=_0.0.0.0/0,_::/0
 PersistentKeepalive_=_15
 
-#_PL_AWG_EU-08__conn_id:_28a24bad-5dfa-4d34-a0b9-46d360687a27
+#_PL1__conn_id:_28a24bad-5dfa-4d34-a0b9-46d360687a27
+
+[Interface]
+PrivateKey_=_FjK61xkHkinJhNNNdHP540DJBKeplV7S8UUAP9L4MOM=
+Address_=_10.77.13.146/32
+MTU_=_1280
+DNS_=_1.1.1.1
+
+Jc_=_6
+Jmin_=_57
+Jmax_=_141
+S1_=_41
+S2_=_54
+S3_=_14
+S4_=_9
+H1_=_100000-200000
+H2_=_300000-400000
+H3_=_500000-600000
+H4_=_700000-800000
+I1_=_r_128
+I2_=_
+I3_=_
+I4_=_
+I5_=_
+RandomTrailers_=_on
+DisableCookies_=_on
+
+[Peer]
+PublicKey_=_cJRxoCK7cjucOBJqBlZJX9IkiweJ4fyqR9plBYWhwFw=
+Endpoint_=_5.180.43.201:444
+AllowedIPs_=_0.0.0.0/0,_::/0
+PersistentKeepalive_=_15
+
+#_Kazakhstan__conn_id:_28a24bad-5dfa-4d34-a0b9-46d360687a27
