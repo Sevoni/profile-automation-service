@@ -32,8 +32,9 @@ Endpoint_=_109.120.178.116:443
 AllowedIPs_=_0.0.0.0/0,_::/0
 PersistentKeepalive_=_15
 
-#_FR_AWG_EU-04__conn_id:_b9ed67a3-c91d-487a-8abd-70611365a7bd
+#_Please_update_app__conn_id:_b9ed67a3-c91d-487a-8abd-70611365a7bd
 
+vless://ae69712e-8928-48d4-92da-8978d5f0b027@repo2.frkn.org:443?encryption=none&security=tls&type=xhttp&host=repo2.frkn.org&path=%2Fdownloads&sni=repo2.frkn.org&mode=packet-up&extra=%7B%22uplinkHTTPMethod%22%3A%22GET%22%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xPaddingHeader%22%3A%22X-Cache%22%2C%22xPaddingKey%22%3A%22_dc%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingPlacement%22%3A%22queryInHeader%22%7D#BelySlon%20%208978d5f0b027%20XHTTP-CDN
 [Interface]
 PrivateKey_=_KQJd7h7M6oCSBSRGjupbojXaqrDerSzn5A2LxjCm2uE=
 Address_=_100.64.12.215/32
