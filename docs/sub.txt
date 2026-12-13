@@ -70,7 +70,7 @@ PersistentKeepalive_=_25
 PrivateKey_=_Go0N/8RU2oqKEMjn0D84Z6OkrbY+n3ogFhV8OTYgHYU=
 Address_=_10.77.13.156/32
 MTU_=_1420
-DNS_=_1.1.1.1
+DNS_=_1.1.1.1,1.0.0.1
 
 Jc_=_5
 Jmin_=_69
@@ -90,12 +90,12 @@ I4_=_
 I5_=_
 
 [Peer]
-PublicKey_=_BMTx/Wg2FNs7WsIt+cnKc1XmsaDy8oACPRLVhAr13XM=
-Endpoint_=_195.133.80.155:443
+PublicKey_=_7mCea3xvKOnT5VicYBjqkg+0VJhhvKLjwIhObUjjjlk=
+Endpoint_=_195.133.80.155:8444
 AllowedIPs_=_0.0.0.0/0,_::/0
 PersistentKeepalive_=_15
 
-#_PL_AWG_EU-08__conn_id:_b9ed67a3-c91d-487a-8abd-70611365a7bd
+#_PL1__conn_id:_b9ed67a3-c91d-487a-8abd-70611365a7bd
 
 [Interface]
 PrivateKey_=_Go0N/8RU2oqKEMjn0D84Z6OkrbY+n3ogFhV8OTYgHYU=
