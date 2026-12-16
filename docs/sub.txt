@@ -34,11 +34,12 @@ PersistentKeepalive_=_15
 
 #_France_AWG3.1__conn_id:_68edf8a2-e0aa-4d4e-a6cc-a70819b1c77a
 
+vless://ae3ace74-f246-4e09-9b28-9bd4f8ae3c97@repo2.frkn.org:443?encryption=none&security=tls&type=xhttp&host=repo2.frkn.org&path=%2Fdownloads&sni=repo2.frkn.org&mode=packet-up&extra=%7B%22uplinkHTTPMethod%22%3A%22GET%22%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xPaddingHeader%22%3A%22X-Cache%22%2C%22xPaddingKey%22%3A%22_dc%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingPlacement%22%3A%22queryInHeader%22%7D#BelySlon%20%209bd4f8ae3c97%20XHTTP-CDN
 [Interface]
 PrivateKey_=_68cA0NwBuL9BSPDlIMC4ls+A8so97E17mFe4srTiS68=
 Address_=_100.64.12.217/32
 MTU_=_1420
-DNS_=_1.1.1.1,1.0.0.1
+DNS_=_1.1.1.1
 
 Jc_=_5
 Jmin_=_69
@@ -69,7 +70,7 @@ PersistentKeepalive_=_25
 PrivateKey_=_YYgYibQYIZVIJQLvy/ScCbxKwV8mF7OMLxEIonDiRm4=
 Address_=_10.77.13.158/32
 MTU_=_1420
-DNS_=_1.1.1.1,1.0.0.1
+DNS_=_1.1.1.1
 
 Jc_=_5
 Jmin_=_69
