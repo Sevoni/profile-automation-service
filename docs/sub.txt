@@ -32,9 +32,9 @@ Endpoint_=_109.120.178.116:443
 AllowedIPs_=_0.0.0.0/0,_::/0
 PersistentKeepalive_=_15
 
-#_FR_AWG_EU-04__conn_id:_68edf8a2-e0aa-4d4e-a6cc-a70819b1c77a
+#_France_AWG3.1__conn_id:_68edf8a2-e0aa-4d4e-a6cc-a70819b1c77a
 
-vless://ae3ace74-f246-4e09-9b28-9bd4f8ae3c97@repo2.frkn.org:443?encryption=none&security=tls&type=xhttp&host=repo2.frkn.org&path=%2Fdownloads&sni=repo2.frkn.org&mode=packet-up&extra=%7B%22uplinkHTTPMethod%22%3A%22GET%22%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xPaddingHeader%22%3A%22X-Cache%22%2C%22xPaddingKey%22%3A%22_dc%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingPlacement%22%3A%22queryInHeader%22%7D#BelySlon%20%209bd4f8ae3c97%20XHTTP-CDN
+vless://ae3ace74-f246-4e09-9b28-9bd4f8ae3c97@repo3.beacon.frkn.org:443?encryption=none&security=tls&type=xhttp&host=repo3.beacon.frkn.org&path=%2Fdownloads&sni=repo3.beacon.frkn.org&mode=packet-up&extra=%7B%22uplinkHTTPMethod%22%3A%22GET%22%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xPaddingHeader%22%3A%22X-Cache%22%2C%22xPaddingKey%22%3A%22_dc%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingPlacement%22%3A%22queryInHeader%22%7D#BelySlon%20%209bd4f8ae3c97%20XHTTP-CDN
 [Interface]
 PrivateKey_=_68cA0NwBuL9BSPDlIMC4ls+A8so97E17mFe4srTiS68=
 Address_=_100.64.12.217/32
@@ -90,9 +90,9 @@ I4_=_
 I5_=_
 
 [Peer]
-PublicKey_=_7mCea3xvKOnT5VicYBjqkg+0VJhhvKLjwIhObUjjjlk=
-Endpoint_=_195.133.80.155:8444
+PublicKey_=_BMTx/Wg2FNs7WsIt+cnKc1XmsaDy8oACPRLVhAr13XM=
+Endpoint_=_195.133.80.155:443
 AllowedIPs_=_0.0.0.0/0,_::/0
 PersistentKeepalive_=_15
 
-#_PL1__conn_id:_68edf8a2-e0aa-4d4e-a6cc-a70819b1c77a
+#_PL_AWG_EU-08__conn_id:_68edf8a2-e0aa-4d4e-a6cc-a70819b1c77a
